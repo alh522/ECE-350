@@ -1,0 +1,4 @@
+.DS_Store
+logfiles/
+animations/
+__pycache__/
