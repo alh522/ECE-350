@@ -338,7 +338,7 @@ As required by the course, AI-generated code is marked in the source with `# AI-
 
 ## 12. Who did what
 
-*To be filled in by the team.*
+Alex Hume designed the PID steering and ran the Part 1 comparison between PID and P-only. Began with working with Refia to designate design choices that define the project based on proposal. Based on those design specific, used Claude (as noted in Appendix) to generate the draft version. This version was reviewed in depth and tested for robustness and functionality. Worked with Refia on the additional code implementations and analysis. Refia Temizkan led Part II, designing and tuning the adaptive-speed rule and running the comparison against constant speeds on all three paths. She worked with Alex on the seven changes made to the original code, including tuning the gains at equal fin activity, adding the derivative filter, and adding the settled-RMSE and chatter metrics, and ran the tuning and reported experiments. She also built the plotting and animation tools used for the figures and slides, and checked every reported number against the logfiles.
 
 ---
 
