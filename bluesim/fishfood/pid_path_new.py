@@ -1,4 +1,5 @@
-# AI-GENERATED (Claude Fable, [date -- ask Alex]) -- appendix entry 1
+# AI-GENERATED (Claude Fable 5.2, 10/16/2026 ) -- appendix entry [1]
+
 """
 pid_path.py -- PID path following for ONE BlueBot (Part I) plus adaptive
 forward speed (Part II).
